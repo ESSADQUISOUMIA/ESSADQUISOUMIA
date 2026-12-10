@@ -13,7 +13,6 @@
   <img src="https://img.shields.io/badge/Open%20to-PFE%20Internship-2E8B57?style=for-the-badge" alt="Open to PFE Internship" />
 </p>
 
----
 
 ## About Me
 
@@ -23,8 +22,6 @@ Third-year Software Engineering student at **ENSET Mohammedia**, focused on the 
 - Data Scientist Intern at **HPS**, working on behavioral anomaly detection
 - Secretary General at **Google Developer Groups on Campus – ENSET Mohammedia**
 - Exploring Generative AI, LLMs, RAG architectures, and Big Data
-
----
 
 ## Technical Skills
 
