@@ -43,20 +43,7 @@ My goal is to design and develop intelligent, data-driven applications that addr
   <img src="https://skillicons.dev/icons?i=python,tensorflow" />
 </p>
 
-- Data Analysis & Visualization
-- Data Preprocessing & Feature Engineering
-- Supervised and Unsupervised Learning
-- Predictive Modeling & Anomaly Detection
-- Model Evaluation and Optimization
-
 ### Generative AI & NLP
-
-- Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- Natural Language Processing (NLP)
-- Prompt Engineering & Embeddings
-- LangChain, Spring AI, Mistral AI
-- Vector Databases: Qdrant
 
 ### Backend & Application Development
 
@@ -76,25 +63,6 @@ My goal is to design and develop intelligent, data-driven applications that addr
   <img src="https://skillicons.dev/icons?i=docker,git,github,linux,vscode,idea" />
 </p>
 
----
-
-## Featured Projects
-
-### FloraScan — Deep Learning & Computer Vision
-
-Image classification application designed to recognize five flower species using a Convolutional Neural Network (CNN).
-
-**Technologies:** Python, TensorFlow, Streamlit
-
-### Local LLM Chatbot — Generative AI
-
-An application exploring local Large Language Models, with an interactive interface for experimenting with models such as Llama and Qwen.
-
-**Technologies:** Python, Ollama, Streamlit, LLMs
-
-### Behavioral Anomaly Detection — Machine Learning
-
-Machine Learning approaches for identifying anomalous behavioral patterns in privileged-user activities.
 
 **Technologies:** Python, Pandas, Scikit-learn, LightGBM, FastAPI, Docker
 
