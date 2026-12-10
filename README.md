@@ -6,6 +6,7 @@
   Building intelligent solutions through Machine Learning, Deep Learning, and Generative AI.
 </p>
 <p align="center">   <a href="https://www.linkedin.com/in/soumia-essadqui-94471b328/">     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />   </a>   <img src="https://img.shields.io/badge/Open%20to-PFE%20Internship-2E8B57?style=for-the-badge" /> </p>
+
 ## About Me
 
 Third-year Software Engineering student at **ENSET Mohammedia**, focused on the intersection of Data Science, AI, and Software Engineering.
