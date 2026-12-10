@@ -3,7 +3,7 @@
 <h3 align="center">Software Engineering Student | Data Science & AI Engineering</h3>
 
 <p align="center">
-  Passionate about building intelligent solutions through Machine Learning, Deep Learning, and Generative AI.
+  Building intelligent solutions through Machine Learning, Deep Learning, and Generative AI.
 </p>
 
 <p align="center">
@@ -17,79 +17,29 @@
 
 ## About Me
 
-I'm a third-year Software Engineering student at **ENSET Mohammedia**, interested in the intersection of Data Science, Artificial Intelligence, and Software Engineering.
+Third-year Software Engineering student at **ENSET Mohammedia**, focused on the intersection of Data Science, AI, and Software Engineering.
 
-My goal is to design and develop intelligent, data-driven applications that address real-world challenges.
-
-- Software Engineering student at **ENSET Mohammedia**
 - Seeking a **6-month End-of-Studies Internship (PFE)** in Data Science, Machine Learning, or AI Engineering
-- Data Scientist Intern at **HPS**, working on behavioral anomaly detection and machine learning solutions
+- Data Scientist Intern at **HPS**, working on behavioral anomaly detection
 - Secretary General at **Google Developer Groups on Campus – ENSET Mohammedia**
-- Continuously exploring Generative AI, LLMs, RAG architectures, and Big Data technologies
+- Exploring Generative AI, LLMs, RAG architectures, and Big Data
 
 ---
 
 ## Technical Skills
 
-### Programming Languages
+**Languages**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,c,js,php,sql" />
-</p>
+<img src="https://skillicons.dev/icons?i=python,java,c,js,php,sql" />
 
-### Data Science & Machine Learning
+**Data Science, ML & AI**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,tensorflow" />
-</p>
+<img src="https://skillicons.dev/icons?i=python,tensorflow" />
 
-### Generative AI & NLP
+**Backend & Databases**
 
-### Backend & Application Development
+<img src="https://skillicons.dev/icons?i=fastapi,flask,spring,react,angular,nodejs,mysql,postgres,mongodb,redis,elasticsearch,kafka,spark,hadoop" />
 
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,flask,spring,react,angular,nodejs" />
-</p>
+**Tools & DevOps**
 
-### Databases & Big Data
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,elasticsearch,kafka,spark,hadoop" />
-</p>
-
-### Development Tools & DevOps
-
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,git,github,linux,vscode,idea" />
-</p>
-
-
-**Technologies:** Python, Pandas, Scikit-learn, LightGBM, FastAPI, Docker
-
----
-
-## Areas of Interest
-
-- Data Science & Advanced Analytics
-- Machine Learning & Predictive Modeling
-- Deep Learning & Computer Vision
-- Generative AI, LLMs & RAG
-- Anomaly Detection & Intelligent Monitoring
-- Big Data & Distributed Processing
-- AI-powered Software Applications
-
----
-
-## Let's Connect
-
-I'm always interested in collaborating on Data Science and Artificial Intelligence projects, exchanging technical ideas, and exploring new opportunities.
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/soumia-essadqui-94471b328/">
-    <img src="https://img.shields.io/badge/LinkedIn-Soumia%20Essadqui-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
-
-<p align="center">
-  <i>Turning data into insights and ideas into intelligent solutions.</i>
-</p>
+<img src="https://skillicons.dev/icons?i=docker,git,github,linux,vscode,idea" />
