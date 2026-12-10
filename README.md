@@ -11,30 +11,6 @@
 
 ---
 
-## 🛠️ Languages and Tools
-
-### Programming Languages
-
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,java,cpp,c,js,php,html,css](https://skillicons.dev/icons?i=python,java,cpp,c,js,php,html,css)" /> \</p>
-
-### Data Science & Artificial Intelligence
-
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,tensorflow,pytorch](https://skillicons.dev/icons?i=python,tensorflow,pytorch)" /> \</p>
-
-### Frameworks & Development
-
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=fastapi,flask,spring,react,angular,nodejs](https://skillicons.dev/icons?i=fastapi,flask,spring,react,angular,nodejs)" /> \</p>
-
-### Databases & Big Data
-
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,elasticsearch,kafka,spark,hadoop](https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,elasticsearch,kafka,spark,hadoop)" /> \</p>
-
-### Tools & Technologies
-
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=docker,git,github,linux,vscode,idea](https://skillicons.dev/icons?i=docker,git,github,linux,vscode,idea)" /> \</p>
-
----
-
 ## 🚀 Areas of Interest
 
 - Data Science & Advanced Analytics
@@ -45,15 +21,3 @@
 - AI-powered Applications
 
 ---
-
-## 🌐 Connect with Me
-
-\<p align="left">
-&#x20; \<a href="[https://www.linkedin.com/in/soumia-essadqui-94471b328/](https://www.linkedin.com/in/soumia-essadqui-94471b328/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />
-&#x20; \</a>
-\</p>
-
----
-
-⭐ *Turning data into insights and ideas into intelligent solutions.*
