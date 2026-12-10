@@ -1,91 +1,111 @@
-<h1 align="center">Hi 👋, I'm Soumia Essadqui</h1>
+&#x20;\<h1 align="center">Hi 👋, I'm Soumia ESSADQUI\</h1>
 
-<h3 align="center">Software Engineering Student · Aspiring Data Scientist & AI Engineer</h3>
+\<h3 align="center">Software Engineering Student | Data Science & AI Engineering\</h3>
 
-<p align="center">
-  Building intelligent applications with Machine Learning, Deep Learning, and Generative AI.
-</p>
+\<p align="center">
+&#x20; Passionate about building intelligent solutions through Machine Learning, Deep Learning, and Generative AI.
+\</p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/soumia-essadqui-94471b328/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <img src="https://img.shields.io/badge/Open%20to-PFE%20Internship-success?style=for-the-badge" />
-</p>
-
----
-
-## 👩‍💻 About Me
-
-- 🎓 Third-year Software Engineering student at **ENSET Mohammedia**
-- 💼 **Looking for a 6-month End-of-Studies Internship (PFE)** in Data Science / AI
-- 🤝 Secretary General at **Google Developer Groups on Campus – ENSET Mohammedia**
-- 🔭 Passionate about turning data and AI into real-world, production-ready solutions
-- 🌱 Currently exploring **LLMs, RAG, MLOps, and Big Data technologies**
+\<p align="center">
+&#x20; \<a href="[https://www.linkedin.com/in/soumia-essadqui-94471b328/](https://www.linkedin.com/in/soumia-essadqui-94471b328/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<img src="[https://img.shields.io/badge/Open%20to-PFE%20Internship-2E8B57?style=for-the-badge](https://img.shields.io/badge/Open%20to-PFE%20Internship-2E8B57?style=for-the-badge)" />
+\</p>
 
 ---
 
-## 🛠️ Tech Stack
+##  About Me
 
-**Languages**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+I'm a third-year Software Engineering student at **ENSET Mohammedia**, interested in the intersection of Data Science, Artificial Intelligence, and Software Engineering.
 
-**Data Science & AI**
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+My goal is to design and develop intelligent, data-driven applications that address real-world challenges.
 
-**GenAI, Apps & Big Data**
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white)
-![Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat&logo=apachespark&logoColor=white)
-![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=flat&logo=apachehadoop&logoColor=black)
-
-**Tools**
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+-  Software Engineering student at **ENSET Mohammedia**.
+-  Seeking a **6-month End-of-Studies Internship (PFE)** in Data Science, Machine Learning, or AI Engineering.
+-  Data Scientist Intern at **HPS**, working on behavioral anomaly detection and machine learning solutions.
+-  Secretary General at **Google Developer Groups on Campus – ENSET Mohammedia**.
+-  Continuously exploring Generative AI, LLMs, RAG architectures, and Big Data technologies.
 
 ---
 
-## 🚀 Featured Projects
+## Technical Skills
 
-| Project | Description | Tech |
-|---------|-------------|------|
-| 🌸 [**FloraScan**](https://github.com/your-username/florascan) | Streamlit app classifying 5 flower species with a CNN | Python, TensorFlow, Streamlit |
-| 🤖 [**Local LLM Chatbot**](https://github.com/your-username/llm-chatbot) | Chatbot running local LLMs (llama3.2, qwen) with a Streamlit interface | Ollama, Streamlit |
-| 🛡️ [**Security Log Anomaly Detection**](https://github.com/your-username/soc-aegis) | ML pipeline for detecting anomalies in security logs | Python, Scikit-learn |
+### Programming Languages
 
-> 📌 *Replace the links above with your real repositories.*
+\<p>   \<img src="[https://skillicons.dev/icons?i=python,java,cpp,c,js,php,sql](https://skillicons.dev/icons?i=python,java,cpp,c,js,php,sql)" /> \</p>
+
+### Data Science & Machine Learning
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=python,tensorflow](https://skillicons.dev/icons?i=python,tensorflow)" /> \</p>
+
+- Data Analysis & Visualization
+- Data Preprocessing & Feature Engineering
+- Supervised and Unsupervised Learning
+- Predictive Modeling & Anomaly Detection
+- Model Evaluation and Optimization
+
+### Generative AI & NLP
+
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- Natural Language Processing (NLP)
+- Prompt Engineering & Embeddings
+- LangChain, Spring AI, Mistral AI
+- Vector Databases: Qdrant
+
+### Backend & Application Development
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=fastapi,flask,spring,react,angular,nodejs](https://skillicons.dev/icons?i=fastapi,flask,spring,react,angular,nodejs)" /> \</p>
+
+### Databases & Big Data
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,elasticsearch,kafka,spark,hadoop](https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,elasticsearch,kafka,spark,hadoop)" /> \</p>
+
+### Development Tools & DevOps
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=docker,git,github,linux,vscode,idea](https://skillicons.dev/icons?i=docker,git,github,linux,vscode,idea)" />
+\</p>
 
 ---
 
-## 🎯 Areas of Interest
+##  Featured Projects
 
-- 📊 Data Science & Advanced Analytics
-- 🧠 Machine Learning & Predictive Modeling
-- 👁️ Deep Learning & Computer Vision
-- ✨ Generative AI, LLMs & RAG
-- ⚡ Big Data & Distributed Systems
-- 🧩 AI-powered Applications
+###  FloraScan — Deep Learning & Computer Vision
+
+Image classification application designed to recognize five flower species using a Convolutional Neural Network (CNN).
+
+**Technologies:** Python, TensorFlow, Streamlit.
+
+###  Local LLM Chatbot — Generative AI
+
+An application exploring local Large Language Models, with an interactive interface for experimenting with models such as Llama and Qwen.
+
+**Technologies:** Python, Ollama, Streamlit, LLMs.
+
+###  Behavioral Anomaly Detection — Machine Learning
+
+Machine Learning approaches for identifying anomalous behavioral patterns in privileged-user activities.
+
+**Technologies:** Python, Pandas, Scikit-learn, LightGBM, FastAPI, Docker.
 
 ---
 
-## 📊 GitHub Stats
+##  Areas of Interest
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&theme=default&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=your-username&layout=compact&hide_border=true" />
-</p>
+- Data Science & Advanced Analytics
+- Machine Learning & Predictive Modeling
+- Deep Learning & Computer Vision
+- Generative AI, LLMs & RAG
+- Anomaly Detection & Intelligent Monitoring
+- Big Data & Distributed Processing
+- AI-powered Software Applications
 
----
+## 🤝 Let's Connect
 
-## 📫 Let's Connect
+I'm always interested in collaborating on Data Science and Artificial Intelligence projects, exchanging technical ideas, and exploring new opportunities.
 
-I'm actively looking for a **PFE internship in Data Science / AI**. Feel free to reach out!
+\<p align="left">   \<a href="[https://www.linkedin.com/in/soumia-essadqui-94471b328/](https://www.linkedin.com/in/soumia-essadqui-94471b328/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Soumia%20Essadqui-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Soumia%20Essadqui-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
 
-[![LinkedIn](https://img.shields.io/badge/Connect%20on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/soumia-essadqui-94471b328/)
+\<p align="center">   \<i>Turning data into insights and ideas into intelligent solutions.\</i> \</p>
