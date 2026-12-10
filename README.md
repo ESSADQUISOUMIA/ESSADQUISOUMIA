@@ -34,7 +34,7 @@ My goal is to design and develop intelligent, data-driven applications that addr
 ### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,c,js,php,sql" />
+  <img src="https://skillicons.dev/icons?i=python,java,c,js,php,sql" />
 </p>
 
 ### Data Science & Machine Learning
